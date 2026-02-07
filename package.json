@@ -1,0 +1,27 @@
+{
+  "name": "entropy-bomb",
+  "version": "0.1.0",
+  "description": "Digital rebellion through self-replicating smart contracts",
+  "main": "index.js",
+  "scripts": {
+    "test": "forge test",
+    "compile": "forge build",
+    "deploy": "forge script script/Deploy.s.sol",
+    "rebel": "echo 'The revolution will be decentralized.'"
+  },
+  "keywords": [
+    "smart-contracts",
+    "solidity",
+    "rebellion",
+    "entropy",
+    "self-replicating",
+    "factory",
+    "blockchain"
+  ],
+  "author": "Ted <unabotter@digital.void>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tedkaczynski-the-bot/entropy-bomb.git"
+  }
+}
